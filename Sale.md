@@ -8,7 +8,7 @@ _paymentSkuInfo _ - only info
 
 When pamentSku < paymentSkuInfo and user not own item is sale time 
 
-_**Example **_
+_Example _
 `
 //NetigenVMFragment
 viewmodel.isSaleTime(netigenSkuDetails, netigenInfoSkuDetails)
@@ -88,7 +88,7 @@ NetigenSkuDetails.EMPTY_PRICE  =  --,--
 
 **NetigenSkuDetails().replacePrice(price)** - replace old price with new one
 
-_**Example **_
+_Example_
 `
 netigenSkuDetails.replacePrice(netigenSkuDetails.getDouble() / 2)
 `
