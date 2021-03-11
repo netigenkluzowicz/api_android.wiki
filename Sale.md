@@ -8,7 +8,7 @@ _paymentSkuInfo _ - only info
 
 When pamentSku < paymentSkuInfo and user not own item is sale time 
 
-_Example _
+_Example_
 `
 //NetigenVMFragment
 viewmodel.isSaleTime(netigenSkuDetails, netigenInfoSkuDetails)
@@ -25,6 +25,8 @@ viewModel.getAppSkuDetails(FlavoursConst.NO_ADS_KEY)
 }
 
 `
+
+***
 
 ## **Firebase Cloud Messaging**
 
@@ -89,9 +91,8 @@ NetigenSkuDetails.EMPTY_PRICE  =  --,--
 **NetigenSkuDetails().replacePrice(price)** - replace old price with new one
 
 _Example_
-`
-netigenSkuDetails.replacePrice(netigenSkuDetails.getDouble() / 2)
-`
+
+`netigenSkuDetails.replacePrice(netigenSkuDetails.getDouble() / 2)`
 
 
 
