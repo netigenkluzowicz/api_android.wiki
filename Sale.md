@@ -58,7 +58,7 @@ Background - **System tray**
 class SaleFirebaseMessagingService : FirebaseMessagingService() {
 
    override fun onMessageReceived(remoteMessage: RemoteMessage) {
-       remoteMessage.notification.let {
+       remoteMessage.notification?.let {
            val title = remoteMessage.notification?.title
            val message = remoteMessage.notification?.body
            if (title != null && message != null) {
