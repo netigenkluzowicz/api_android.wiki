@@ -46,9 +46,10 @@ dependencies {
 ### FirebaseMessagingService
 
 Foreground - **onMessageReceived()**
+
 Background - **System tray**
-`
-class SaleFirebaseMessagingService : FirebaseMessagingService() {
+
+`class SaleFirebaseMessagingService : FirebaseMessagingService() {
 
    override fun onMessageReceived(remoteMessage: RemoteMessage) {
        remoteMessage.notification.let {
@@ -69,9 +70,7 @@ class SaleFirebaseMessagingService : FirebaseMessagingService() {
        // topic form Firebase Console
        const val FCM_PREMIUM_SALE_TOPIC = "discount-premium-offer"
    }
-}
-
-`
+}`
 
 ### MainActivity
 
