@@ -9,6 +9,10 @@ NetigenApi **3.3.5**
 
 When **pamentSku < paymentSkuInfo** and user not own item is sale time 
 
+_* to make sale time change paymentSku_
+
+_* to make change price change paymentSku and paymentSkuInfo_
+
 _Example_
 ```
 //NetigenVMFragment
