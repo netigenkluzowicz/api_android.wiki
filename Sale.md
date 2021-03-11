@@ -3,11 +3,11 @@ NetigenApi **3.3.5**
 
 ## One payment two SKU
 
-_paymentSku_ - to makePurchase()
+**_paymentSku_** - to makePurchase()
 
-_paymentSkuInfo_  - only info
+**_paymentSkuInfo_**  - only info
 
-When pamentSku < paymentSkuInfo and user not own item is sale time 
+When **pamentSku < paymentSkuInfo** and user not own item is sale time 
 
 _Example_
 ```
