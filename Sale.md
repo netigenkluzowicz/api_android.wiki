@@ -31,7 +31,7 @@ viewModel.getAppSkuDetails(FlavoursConst.NO_ADS_KEY)
 
 ## **Firebase Cloud Messaging**
 
-Firebase Console / Cloud Messaging / Notification/ Target/ Topic - set **message topic** e.g. discount-premium-offer
+**Firebase Console / Cloud Messaging / Notification/ Target/ Topic** - set **message topic** e.g. discount-premium-offer
 
 ### gradle
 
