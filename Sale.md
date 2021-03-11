@@ -9,7 +9,7 @@ _paymentSkuInfo _ - only info
 When pamentSku < paymentSkuInfo and user not own item is sale time 
 
 _Example_
-`
+```
 //NetigenVMFragment
 viewmodel.isSaleTime(netigenSkuDetails, netigenInfoSkuDetails)
 
@@ -24,7 +24,7 @@ viewModel.getAppSkuDetails(FlavoursConst.NO_ADS_KEY)
         }
 }
 
-`
+```
 
 ***
 
@@ -34,14 +34,14 @@ Firebase Console / Cloud Messaging / Notification/ Target/ Topic - set **message
 
 ### gradle
 
-`
+```
 dependencies {
     implementation platform('com.google.firebase:firebase-bom:26.6.0')
     implementation 'com.google.firebase:firebase-messaging'
     implementation 'com.google.firebase:firebase-analytics'
 }
 
-`
+```
 
 ### FirebaseMessagingService
 
@@ -49,7 +49,8 @@ Foreground - **onMessageReceived()**
 
 Background - **System tray**
 
-`class SaleFirebaseMessagingService : FirebaseMessagingService() {
+```
+class SaleFirebaseMessagingService : FirebaseMessagingService() {
 
    override fun onMessageReceived(remoteMessage: RemoteMessage) {
        remoteMessage.notification.let {
@@ -70,7 +71,8 @@ Background - **System tray**
        // topic form Firebase Console
        const val FCM_PREMIUM_SALE_TOPIC = "discount-premium-offer"
    }
-}`
+}
+```
 
 ### MainActivity
 
