@@ -74,12 +74,11 @@ Background - **System tray**
 
 ### MainActivity
 
-`
-private fun subscribeToSaleFCM() {
-   FirebaseMessaging.getInstance().subscribeToTopic(FCM_PREMIUM_SALE_TOPIC)
-}
 
-`
+`private fun subscribeToSaleFCM() {`
+   `FirebaseMessaging.getInstance().subscribeToTopic(FCM_PREMIUM_SALE_TOPIC)`
+`}`
+
 
 ### NetigenSkuDetails
 
